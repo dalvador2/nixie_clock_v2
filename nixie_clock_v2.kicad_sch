@@ -2,9 +2,19 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid ae913a75-392d-4b18-a3da-eee32f348ca8)
+	(uuid "ae913a75-392d-4b18-a3da-eee32f348ca8")
 	(paper "A4")
 	(lib_symbols)
+	(text "hole size under nixie tube. M3"
+		(exclude_from_sim no)
+		(at 92.202 74.168 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ae945ea1-57c1-4be6-9f02-c69ff93ed6f8")
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")

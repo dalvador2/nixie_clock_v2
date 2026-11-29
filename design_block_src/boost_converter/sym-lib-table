@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "JLCImport") (type "KiCad") (uri "/home/torinstorkey/Documents/nixie_clock_v2/JLCImport.kicad_sym") (options "") (descr ""))
+)
